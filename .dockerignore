@@ -1,0 +1,11 @@
+
+**/.gitignore
+**/*:Zone.Identifier
+**/*.log
+**/logs
+**/__pycache__
+**/*.tmp
+README.md
+test.sh
+grade.sh
+compose.yaml
